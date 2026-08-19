@@ -94,17 +94,31 @@
         </section>
 
         <section class="order-form">
+            <h1 class="feature-text">Order Books</h1>
             <form action="get">
-                Name: <input type="text">
-                Email: <input type="email">
-                Phone: <input type="phone">
+                <label for="Enter Name">Name: </label><input type="text"><br><br>
+                <label for="Enter Email">Email: </label><input type="email"><br><br>
+                <label for="Enter Phone Number">Phone: </label><input type="phone"><br><br>
+                <label for="Book">Choose a book:</label>
+                    <select name="book">
+                        <option value="Python-Intermediate">Learn Python from Zero to Hero</option>
+                        <option value="Python-Basic">Learn Python</option>
+                        <option value="Java">Learn Java</option>
+                        <option value="C++">Learn C++</option>
+                    </select><br><br>
+                <label for="Quantity">Quantity</label><input type="number"><br><br>
+                <input type="submit" class="btn-1" value="Buy Now"><br><br>
             </form>
         </section>
 
         <footer>
-            <a href="#email">abc@mail.com</a>
-            <a href="#contact">Contact</a>
-            <h4>© 2026 My E-book Store. All rights reserved.</h4>
+            <div>
+                <a href="#email">abc@mail.com</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div>
+                <h4>© 2026 My E-book Store. All rights reserved.</h4>
+            </div>
         </footer>
     </main>
 </body>
