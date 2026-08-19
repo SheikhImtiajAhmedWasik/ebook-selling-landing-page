@@ -1,6 +1,11 @@
 * {
-    margin: 0;
+    margin-left: 10px;
+    margin-right: 10px;
     padding: 0;
+}
+
+body {
+    background-color: #F9F9FF;
 }
 
 nav {
@@ -43,30 +48,109 @@ main {
 }
 
 section {
-    margin-top: 20px;
-    margin-bottom: 20px;
+    margin-top: 50px;
+    margin-bottom: 100px;
 }
 
 .hero {
+    height: 10%;
     display: flex;
-    justify-content: space-between;
-    gap: 50px;
+    justify-content: center;
+    margin-left: 5%;
+    margin-right: 5%;
+    gap: 10%;
 }
 
-.hero .book {
-    margin-left: 40px;
-    padding: 10px;
+.book h1 {
+    font-size: 48px;
+    margin-bottom: 40px;
 }
 
-.hero .book-image {
-    margin-right: 40px;
+.book p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.book h4 {
+    font-size: 30px;
 }
 
 .hero img {
-    height: 300px;
+    height: 100%;
+    border-radius: 20px;
 }
 
-.pricing-book{
+.about-book {
+    background-color: #F0F3FF;
     display: flex;
-    justify-content: space-between;
+    /* flex-wrap: wrap; */
+    justify-content: center;
+    gap: 60px;
+}
+
+.about-book div {
+    width: 45%;
+    text-align: justify;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.about-book .book-div {
+    background-color: #F9F9FF;
+    margin: 30px;
+    border-radius: 15px;
+}
+
+.feature-text {
+    text-align: center;
+}
+
+.book-feature {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.feature-div {
+    background-color: #F0F3FF;
+    margin: 10px;
+    border-radius: 15px;
+}
+
+.pricing-book {
+    background-color: #F0F3FF;
+    padding: 20px;
+}
+
+.book-list {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.book-list div {
+    background-color: #F9F9FF;
+    margin: 10px;
+    border-radius: 15px;
+}
+
+.btn-1 {
+    background-color: #4caf50;
+    color: white;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.btn-1:hover {
+    background-color: #45a049;
+}
+
+.book-list .btn-1 {
+    align-items: center;
 }
